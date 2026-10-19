@@ -22,6 +22,8 @@ async function getTranslationProgressTable(
         return err(error)
     }
 
+    translationsProgress.sort((a, b) => b[1] - a[1])
+
     const headers: string[] = ["|"]
     const separators: string[] = ["|"]
     const progressValues: string[] = ["|"]
